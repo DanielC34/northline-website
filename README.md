@@ -4,6 +4,10 @@ A static multi-page website for **Northline**, a freight visibility product.
 Home, Products, Solutions, Pricing, Resources and a working Dashboard demo.
 No build step, no backend, no dependencies — just HTML, CSS, JS, local fonts and photos.
 
+## Live site
+
+[View the live Northline site](https://silly-meringue-df58ff.netlify.app/)
+
 ## Run it locally
 
 **Option 1 — just open it.** Double-click `index.html` in any browser. Everything

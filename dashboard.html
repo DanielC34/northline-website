@@ -1,0 +1,99 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Northline — Dashboard</title>
+<meta name="description" content="Live shipment board: positions, ETAs and exceptions across every lane.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3.5 L26.5 20 L19.5 20 L19.5 28.5 L12.5 28.5 L12.5 20 L5.5 20 Z' fill='%2316140F'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<div class="app">
+  <aside class="sidebar">
+    <a class="logo light sm" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3.5 L26.5 20 L19.5 20 L19.5 28.5 L12.5 28.5 L12.5 20 L5.5 20 Z" fill="#FFFFFF"/></svg> Northline</a>
+    <div class="side-label">OPERATIONS</div>
+    <div class="side-item active" data-side="overview">Overview</div>
+    <div class="side-item" data-side="shipments">Shipments</div>
+    <div class="side-item" data-side="vessels">Vessels</div>
+    <div class="side-item" data-side="customs">Customs</div>
+    <div class="side-item" data-side="documents">Documents</div>
+    <div class="side-item" data-side="reports">Reports</div>
+    <div class="side-item" data-side="settings">Settings</div>
+    <div class="side-spacer"></div>
+    <div class="side-user"><span class="avatar">AR</span><span><b>Ana Rivera</b><small>Ops Manager</small></span></div>
+  </aside>
+  <div class="app-main">
+    <div class="topbar">
+      <label class="top-search">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#6E6A5E" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
+        <input id="dash-search" type="search" placeholder="Search shipments, vessels, documents…" aria-label="Search shipments">
+      </label>
+      <div class="top-actions">
+        <span class="bell" data-toast="3 unread alerts — see Exceptions below."><i></i></span>
+        <button class="nav-cta dark" data-modal="shipment">+ New shipment</button>
+        <span class="avatar">AR</span>
+      </div>
+    </div>
+    <div class="app-body">
+      <div class="app-head">
+        <div>
+          <span class="mono">TUESDAY 22 DECEMBER 2026</span>
+          <h2 class="h2 sm">248 shipments active · 96.4% on time · <span class="bad-txt"><span id="exc-count">3</span> exceptions</span></h2>
+          <p class="showing-line" id="showing-line" style="margin-top:8px;"></p>
+        </div>
+        <div class="filters">
+          <button class="fchip on" type="button" data-filter="all">ALL</button>
+          <button class="fchip" type="button" data-filter="on time">ON TIME</button>
+          <button class="fchip" type="button" data-filter="delayed">DELAYED</button>
+          <button class="fchip" type="button" data-filter="customs hold">CUSTOMS</button>
+        </div>
+      </div>
+      <div class="table-scroll"><table class="data-table wide">
+        <thead><tr><th>SHIPMENT</th><th>ROUTE</th><th>VESSEL</th><th>ETA</th><th>STATUS</th></tr></thead>
+        <tbody id="shipments-body"><tr data-status="on time"><td class="mono-id">NL-8841</td><td class="mono">RTM → SIN</td><td>MV Aurora</td><td class="mono">Fri 14:20</td><td><span class="chip ok">ON TIME</span></td></tr><tr data-status="delayed"><td class="mono-id">NL-8842</td><td class="mono">SHA → HAM</td><td>MV Kestrel</td><td class="mono">Mon 09:10</td><td><span class="chip warn">DELAYED 2D</span></td></tr><tr data-status="on time"><td class="mono-id">NL-8843</td><td class="mono">BUS → LAX</td><td>MV Solstice</td><td class="mono">Wed 18:45</td><td><span class="chip ok">ON TIME</span></td></tr><tr data-status="in transit"><td class="mono-id">NL-8844</td><td class="mono">BUS → RTM</td><td>MV Halcyon</td><td class="mono">Thu 11:30</td><td><span class="chip grey">IN TRANSIT</span></td></tr><tr data-status="customs hold"><td class="mono-id">NL-8845</td><td class="mono">LOS → ANR</td><td>MV Meridian</td><td class="mono">Sat 08:00</td><td><span class="chip bad">CUSTOMS HOLD</span></td></tr><tr data-status="on time"><td class="mono-id">NL-8846</td><td class="mono">SIN → RTM</td><td>MV Sirocco</td><td class="mono">Sun 22:10</td><td><span class="chip ok">ON TIME</span></td></tr><tr data-status="on time"><td class="mono-id">NL-8847</td><td class="mono">RTM → LOS</td><td>MV Bavel</td><td class="mono">Mon 06:30</td><td><span class="chip ok">ON TIME</span></td></tr></tbody>
+      </table></div>
+      <div class="dash-grid">
+        <div class="panel">
+          <h4>LATEST EVENTS</h4>
+          <div id="event-list"><div class="event"><span class="mono">06:41:12</span><p><b>NL-8841</b> departed RTM, Berth 4</p></div><div class="event"><span class="mono">06:38:03</span><p><b>NL-8842</b> ETA revised +2 days — congestion</p></div><div class="event"><span class="mono">06:31:47</span><p><b>NL-8843</b> berth confirmed, LAX</p></div><div class="event"><span class="mono">06:22:10</span><p><b>NL-8845</b> customs hold — certificate missing</p></div><div class="event"><span class="mono">06:15:55</span><p><b>NL-8846</b> loaded, sealed, departed SIN</p></div></div>
+        </div>
+        <div class="panel">
+          <h4 id="exc-title">EXCEPTIONS — ACTION NEEDED (3)</h4>
+          <div class="exc-item"><span class="sev warn"></span><p><b>NL-8842</b> — Congestion at Hamburg. Revised ETA Mon 09:10.</p><button class="mini-btn" data-done="Reassignment requested for NL-8842.">REASSIGN</button></div>
+          <div class="exc-item"><span class="sev bad"></span><p><b>NL-8845</b> — Customs hold. Certificate of origin missing.</p><button class="mini-btn" data-done="Broker notified for NL-8845.">NOTIFY BROKER</button></div>
+          <div class="exc-item"><span class="sev info"></span><p><b>MV Solstice</b> — Berth change at Los Angeles. No ETA impact.</p><button class="mini-btn" data-done="Berth change acknowledged.">ACKNOWLEDGE</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="modal-backdrop" data-modal-id="shipment" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="ship-title">
+    <button class="modal-close" data-close aria-label="Close">&times;</button>
+    <div class="modal-body">
+      <h3 id="ship-title">New shipment</h3>
+      <p>Add a booking to the board. It appears in the table immediately.</p>
+      <form data-form="shipment">
+        <div class="form-row"><label for="sh-id">SHIPMENT ID</label><input id="sh-id" name="id" value="NL-8848" required></div>
+        <div class="form-row"><label for="sh-origin">ORIGIN PORT</label>
+          <select id="sh-origin" name="origin"><option>RTM</option><option>SHA</option><option>BUS</option><option>SIN</option><option>LOS</option></select></div>
+        <div class="form-row"><label for="sh-dest">DESTINATION PORT</label>
+          <select id="sh-dest" name="dest"><option>SIN</option><option>HAM</option><option>LAX</option><option>RTM</option><option>ANR</option></select></div>
+        <div class="form-row"><label for="sh-vessel">VESSEL</label>
+          <select id="sh-vessel" name="vessel"><option>MV Aurora</option><option>MV Kestrel</option><option>MV Solstice</option><option>MV Halcyon</option><option>MV Meridian</option><option>MV Sirocco</option><option>MV Bavel</option></select></div>
+        <div class="form-row"><label for="sh-eta">ETA</label><input id="sh-eta" name="eta" value="Tue 09:00" required></div>
+        <div class="form-row"><label for="sh-status">STATUS</label>
+          <select id="sh-status" name="status"><option>ON TIME</option><option>IN TRANSIT</option><option>CUSTOMS HOLD</option><option>DELAYED</option></select></div>
+        <button class="btn btn-dark" type="submit">Add to board &rarr;</button>
+      </form>
+    </div>
+    <div class="form-success"><div class="tick">&#10003;</div><h3>Added.</h3><p>Your shipment is on the board.</p></div>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>

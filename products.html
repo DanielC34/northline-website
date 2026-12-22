@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Products — Northline</title>
+<meta name="description" content="Tracking, customs, documents and analytics for freight teams. One record per shipment.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3.5 L26.5 20 L19.5 20 L19.5 28.5 L12.5 28.5 L12.5 20 L5.5 20 Z' fill='%2316140F'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+
+<header class="site-nav">
+  <div class="container nav-inner">
+    <a class="logo" href="index.html" aria-label="Northline home"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3.5 L26.5 20 L19.5 20 L19.5 28.5 L12.5 28.5 L12.5 20 L5.5 20 Z" fill="#16140F"/></svg> Northline</a>
+    <ul class="nav-links"><li><a href="index.html" class="">Home</a></li><li><a href="products.html" class="active" aria-current="page">Products</a></li><li><a href="solutions.html" class="">Solutions</a></li><li><a href="pricing.html" class="">Pricing</a></li><li><a href="resources.html" class="">Resources</a></li></ul>
+    <div class="nav-actions">
+      <a class="signin" href="dashboard.html">Sign in</a>
+      <button class="nav-cta" data-modal="trial">Get started</button>
+      <button class="menu-btn" aria-expanded="false" aria-label="Menu">MENU</button>
+    </div>
+  </div>
+</header>
+<main>
+  <section class="hero">
+    <div class="container hero-center">
+      <div class="kicker"><span class="sq"></span>PRODUCTS</div>
+      <h1 class="h1">Tools dispatchers<br>actually open.</h1>
+      <p class="sub">Four modules, one record per shipment. Built with the people who work the morning board — not the people who sell software.</p>
+      <div class="cta-row center">
+        <button class="btn btn-dark" data-modal="trial">Start free trial <span class=arr>&rarr;</span></button>
+        <button class="btn btn-line" data-modal="sales">Talk to sales</button>
+      </div>
+    </div>
+  </section>
+  <section class="sec" style="padding-top:8px;">
+    <div class="container"><a class="idx-row" href="#tracking"><span class="mono">01</span><h3>Tracking</h3><p>Positions, ETAs and exceptions — from AIS, GPS and port feeds.</p><span class="mono-tag">AIS · GPS · EDI</span><span class="arrow">&rarr;</span></a><a class="idx-row" href="#customs"><span class="mono">02</span><h3>Customs</h3><p>Declarations, duties and broker handoffs in one place.</p><span class="mono-tag">40+ TRADE LANES</span><span class="arrow">&rarr;</span></a><a class="idx-row" href="#documents"><span class="mono">03</span><h3>Documents</h3><p>Bills of lading and invoices, read and filed automatically.</p><span class="mono-tag">OCR · E-SIGN</span><span class="arrow">&rarr;</span></a><a class="idx-row" href="#analytics"><span class="mono">04</span><h3>Analytics</h3><p>Cost and on-time performance, by lane and by carrier.</p><span class="mono-tag">CSV · API</span><span class="arrow">&rarr;</span></a></div>
+  </section>
+  <div class="container">
+  
+  <section class="prod-detail reveal" id="tracking">
+      <div class="prod-copy">
+        <span class="step-num">01</span>
+        <h2 class="h2">Positions,<br>not promises.</h2>
+        <p class="lead">Every vessel, container and truck in one list — updated as the data arrives, not on a schedule.</p>
+        <div class="specs"><div class="spec-row"><span>UPDATE INTERVAL</span><b>60 seconds</b></div><div class="spec-row"><span>SOURCES</span><b>AIS · GPS · Port feeds</b></div><div class="spec-row"><span>ALERTS</span><b>ETA change over 4 hours</b></div></div>
+      </div>
+      <div class="panel">
+        <h4>EVENT LOG — LIVE</h4>
+        <div class="event"><span class="mono">06:41:12</span><p><b>NL-8841</b> departed RTM, Berth 4</p></div><div class="event"><span class="mono">06:38:03</span><p><b>NL-8842</b> ETA revised +2 days — congestion</p></div><div class="event"><span class="mono">06:31:47</span><p><b>NL-8843</b> berth confirmed, LAX</p></div><div class="event"><span class="mono">06:22:10</span><p><b>NL-8845</b> customs hold — certificate missing</p></div><div class="event"><span class="mono">06:15:55</span><p><b>NL-8846</b> loaded, sealed, departed SIN</p></div>
+      </div>
+  </section>
+  
+  <section class="prod-detail flip reveal" id="customs">
+      <div class="prod-copy">
+        <span class="step-num">02</span>
+        <h2 class="h2">Paperwork,<br>handled once.</h2>
+        <p class="lead">Declarations generated from the shipment record. Brokers see exactly what they need — nothing else.</p>
+        <div class="specs"><div class="spec-row"><span>HS CLASSIFICATION</span><b>Built in</b></div><div class="spec-row"><span>DUTY CALCULATION</span><b>40+ trade lanes</b></div><div class="spec-row"><span>BROKER ACCESS</span><b>Read-only links</b></div></div>
+      </div>
+      <div class="panel">
+        <h4>CUSTOMS DECLARATIONS</h4>
+        
+      <div class="table-scroll"><table class="data-table tight">
+        <thead><tr><th>DECLARATION</th><th>HS CODE</th><th>STATUS</th></tr></thead>
+        <tbody>
+          <tr><td class="mono-id">NL-8841</td><td class="mono">8471</td><td><span class="chip ok">CLEARED</span></td></tr>
+          <tr><td class="mono-id">NL-8857</td><td class="mono">3902</td><td><span class="chip warn">IN REVIEW</span></td></tr>
+          <tr><td class="mono-id">NL-8862</td><td class="mono">6203</td><td><span class="chip grey">FILED</span></td></tr>
+          <tr><td class="mono-id">NL-8869</td><td class="mono">8517</td><td><span class="chip ok">CLEARED</span></td></tr>
+        </tbody>
+      </table>
+      <p class="panel-foot">4 CLEARED TODAY · 1 IN REVIEW</p></div>
+      </div>
+  </section>
+  
+  <section class="prod-detail reveal" id="documents">
+      <div class="prod-copy">
+        <span class="step-num">03</span>
+        <h2 class="h2">Filed before<br>you ask.</h2>
+        <p class="lead">OCR reads bills of lading and invoices as they arrive. Search by shipment, container or booking number.</p>
+        <div class="specs"><div class="spec-row"><span>FORMATS</span><b>PDF · EDI · Email drop</b></div><div class="spec-row"><span>RETENTION</span><b>7 years</b></div><div class="spec-row"><span>SIGNING</span><b>E-sign included</b></div></div>
+      </div>
+      <div class="panel">
+        <h4>SHIPMENT NL-8841</h4>
+        
+      <div class="doc-row"><span><b>Bill of lading</b><small>NL-8841 · PDF · 1.2 MB · DEC 21</small></span><span class="chip ok">SIGNED</span></div>
+      <div class="doc-row"><span><b>Commercial invoice</b><small>NL-8841 · PDF · 640 KB · DEC 21</small></span><span class="chip ok">SIGNED</span></div>
+      <div class="doc-row"><span><b>Packing list</b><small>NL-8841 · PDF · 310 KB · DEC 20</small></span><span class="chip grey">DRAFT</span></div>
+      <div class="doc-row"><span><b>Certificate of origin</b><small>NL-8845 · REQUIRED</small></span><span class="chip bad">MISSING</span></div>
+      <p class="panel-foot">SEARCH BY SHIPMENT · CONTAINER · BOOKING NUMBER</p>
+      </div>
+  </section>
+  
+  <section class="prod-detail flip reveal" id="analytics">
+      <div class="prod-copy">
+        <span class="step-num">04</span>
+        <h2 class="h2">Numbers that<br>match the board.</h2>
+        <p class="lead">Every figure traces back to a shipment record. No sampling, no estimates dressed up as data.</p>
+        <div class="specs"><div class="spec-row"><span>GRANULARITY</span><b>Shipment · lane · carrier</b></div><div class="spec-row"><span>EXPORT</span><b>CSV · API</b></div><div class="spec-row"><span>REPORTS</span><b>Weekly, on demand</b></div></div>
+      </div>
+      <div class="panel">
+        <h4>LANE PERFORMANCE — NOV 2026</h4>
+        
+      <div class="table-scroll"><table class="data-table tight">
+        <thead><tr><th>LANE</th><th>SHIPMENTS</th><th>ON TIME</th><th>AVG COST</th></tr></thead>
+        <tbody>
+          <tr><td class="mono">RTM → SIN</td><td class="mono">1,204</td><td class="mono">96.4%</td><td class="mono">$412</td></tr>
+          <tr><td class="mono">SHA → HAM</td><td class="mono">986</td><td class="mono">88.1%</td><td class="mono">$388</td></tr>
+          <tr><td class="mono">BUS → LAX</td><td class="mono">874</td><td class="mono">94.7%</td><td class="mono">$355</td></tr>
+          <tr><td class="mono">LOS → ANR</td><td class="mono">412</td><td class="mono">91.2%</td><td class="mono">$267</td></tr>
+        </tbody>
+      </table>
+      <p class="panel-foot">EVERY FIGURE TRACES TO A SHIPMENT RECORD</p></div>
+      </div>
+  </section>
+  </div>
+  
+  <section class="cta-band reveal">
+    <div class="container">
+      <h2 class="h2 light">Try it on your<br>next board.</h2>
+      <p class="cta-copy">Import one week of shipments and see what&rsquo;s actually late.</p>
+      <div class="cta-row">
+        <button class="btn btn-light" data-modal="trial">Start free trial <span class=arr>&rarr;</span></button>
+        <button class="btn btn-outline-light" data-modal="sales">Talk to sales</button>
+      </div>
+      <p class="mono-note">14-DAY TRIAL · NO CREDIT CARD · CANCEL ANYTIME</p>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <div class="f-top">
+      <div class="f-brand">
+        <a class="logo light" href="index.html"><svg width="28" height="28" viewBox="0 0 32 32" fill="none" aria-hidden="true"><path d="M16 3.5 L26.5 20 L19.5 20 L19.5 28.5 L12.5 28.5 L12.5 20 L5.5 20 Z" fill="#FFFFFF"/></svg> Northline</a>
+        <p>Live tracking, customs and documents for freight teams. Built in Rotterdam, used on every ocean.</p>
+        <span class="f-status"><span class="dot"></span>API OPERATIONAL</span>
+      </div>
+      <div class="f-col"><h4>PRODUCT</h4><a href="products.html#tracking">Live tracking</a><a href="products.html#customs">Customs</a><a href="products.html#documents">Documents</a><a href="products.html#analytics">Analytics</a><a href="pricing.html">Pricing</a></div>
+      <div class="f-col"><h4>COMPANY</h4><a data-toast="About page ships with the full build.">About</a><a data-toast="We&rsquo;re hiring dispatchers and engineers — write to jobs@northline.io">Careers</a><a data-toast="Press kit on its way to your inbox.">Press kit</a><a data-modal="sales">Contact</a></div>
+      <div class="f-col"><h4>RESOURCES</h4><a href="resources.html">Blog</a><a data-toast="Help centre ships with the full build.">Help centre</a><a data-toast="API docs ships with the full build.">API docs</a><a data-toast="All systems operational — 99.98% uptime, 90 days.">Status</a></div>
+      <div class="f-col"><h4>LEGAL</h4><a data-toast="Privacy policy ships with the full build.">Privacy</a><a data-toast="Terms ship with the full build.">Terms</a><a data-toast="Security overview ships with the full build.">Security</a></div>
+    </div>
+    <div class="f-bottom">
+      <span>© 2026 NORTHLINE LOGISTICS, INC.</span>
+      <span>ROTTERDAM · SINGAPORE · LOS ANGELES</span>
+    </div>
+  </div>
+</footer>
+
+<div class="modal-backdrop" data-modal-id="trial" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="trial-title">
+    <button class="modal-close" data-close aria-label="Close">&times;</button>
+    <div class="modal-body">
+      <h3 id="trial-title">Start your free trial</h3>
+      <p>14 days, your real shipments, no credit card. We&rsquo;ll email you a board invite within the hour.</p>
+      <form data-form="trial">
+        <div class="form-row"><label for="t-name">FULL NAME</label><input id="t-name" name="name" autocomplete="name" required></div>
+        <div class="form-row"><label for="t-email">WORK EMAIL</label><input id="t-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="form-row"><label for="t-company">COMPANY</label><input id="t-company" name="company" autocomplete="organization" required></div>
+        <div class="form-row"><label for="t-volume">MONTHLY SHIPMENTS</label>
+          <select id="t-volume" name="volume"><option>Under 50</option><option>50 – 500</option><option>500 – 5,000</option><option>Over 5,000</option></select></div>
+        <button class="btn btn-dark" type="submit">Create my board &rarr;</button>
+      </form>
+    </div>
+    <div class="form-success"><div class="tick">&#10003;</div><h3>You&rsquo;re in.</h3><p>Check your inbox — your board invite is on its way.</p></div>
+  </div>
+</div>
+
+<div class="modal-backdrop" data-modal-id="sales" aria-hidden="true">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="sales-title">
+    <button class="modal-close" data-close aria-label="Close">&times;</button>
+    <div class="modal-body">
+      <h3 id="sales-title">Talk to sales</h3>
+      <p>Tell us where you ship. We&rsquo;ll show you the board for your lanes — usually within one business day.</p>
+      <form data-form="sales">
+        <div class="form-row"><label for="s-name">FULL NAME</label><input id="s-name" name="name" autocomplete="name" required></div>
+        <div class="form-row"><label for="s-email">WORK EMAIL</label><input id="s-email" name="email" type="email" autocomplete="email" required></div>
+        <div class="form-row"><label for="s-company">COMPANY</label><input id="s-company" name="company" autocomplete="organization" required></div>
+        <div class="form-row"><label for="s-msg">WHAT DO YOU SHIP?</label><textarea id="s-msg" name="message" rows="3" placeholder="e.g. 200 containers a month, mostly RTM → SIN"></textarea></div>
+        <button class="btn btn-dark" type="submit">Request a demo &rarr;</button>
+      </form>
+    </div>
+    <div class="form-success"><div class="tick">&#10003;</div><h3>Request received.</h3><p>A human will reply within one business day.</p></div>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="assets/js/app.js"></script>
+</body>
+</html>
